@@ -30,11 +30,11 @@ Then, let's see the meaning of each parameters:
 
 `w_t` `w_p` `w_e`: we use a cost function of `Cost()=w_t*time+w_p*power+w_e*energy` by default. `w_t` `w_p` `w_e` are weights of time, power and energy in the cost function. If you are only interested in inference time, you can set `w_t` to 1, and `w_p` `w_e` to 0.  
 
-`n_t` `n_p` `n_e`: they are normalizers of time, power and energy. Before we pass time,power and energy to the cost function they are divided by the normalizers first. With normalizers, the value of time,power and energy can be normalized to around 1, so that when you add them together with weights, the weights have more reasonable value.
+`n_t` `n_p` `n_e`: they are normalizers of time, power and energy. Before we pass time,power and energy to the cost function they are divided by the normalizers first. With normalizers, the value of time,power and energy can be normalized to around 1, so that when you add them together with weights, the weights have more reasonable value. If you do not want to use normilizer, set them to 1.
 
 `alpha` is the `alpha` parameter of outer search.
 
-`max` step is how many step we run outer search at max. This might be useful if you want to terminate faster.
+`max_step` is how many step we run outer search at max. This might be useful if you want to terminate before the outer search is done.
 
 `log_period`: For example with 50, the program prints the search process for every 50 step.
 
@@ -47,4 +47,4 @@ there is also a `--po` parameter, example:
 That means we disable the inner search. In this way, we will fallback to the way how MetaFlow pick an algorihm assignment.
 
 #### Custom cost function 
-If you want to use a costom cost function, you can edit `ops.cc`, the cost function is at the beginning of the file. Change it and re-compile
+If you want to use a costom cost function, you can edit `ops.cc`, the cost function is at the beginning of the file. Change it and re-compile.
