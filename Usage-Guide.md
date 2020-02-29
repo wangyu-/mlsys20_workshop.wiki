@@ -48,3 +48,9 @@ That means we disable the inner search. In this way, we will fallback to the way
 
 #### Custom cost function 
 If you want to use a costom cost function, you can edit `ops.cc`, the cost function is at the beginning of the file. Change it and re-compile.
+
+### Reproduce The Results
+
+All results in the paper are reproduce-able using the parameters mentioned above, except...
+
+Except in table 2, the `MetaFlow Best Time` row, for this row, you have to download and compile the original MetaFlow code, and measure the power manually. There is a script `manual_measure.sh` can help you sample the power periodly. Also make sure you change the parameter of MetaFlow to make it run long enough to make an accurate measurement.
