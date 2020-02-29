@@ -53,4 +53,4 @@ If you want to use a costom cost function, you can edit `ops.cc`, the cost funct
 
 All results in the paper are reproduce-able using the parameters mentioned above, except...
 
-Except in table 2, the `MetaFlow Best Time` row, for this row, you have to download and compile the original [MetaFlow](https://github.com/jiazhihao/metaflow_sysml19) code, and measure the power manually. There is a script `manual_measure.sh` can help you sample the power periodly. Also make sure you change the parameter of MetaFlow to make it run long enough to make an accurate measurement of power.
+Except in table 2, the `MetaFlow Best Time` row, for this row, you have to download and compile the original [MetaFlow](https://github.com/jiazhihao/metaflow_sysml19), and measure the power manually. There is a script `manual_measure.sh` can help you sample the power periodly. Also make sure you change the parameter of MetaFlow to make it run long enough to make an accurate measurement of power.
