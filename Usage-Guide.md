@@ -2,19 +2,19 @@
 
 1. use a linux machine with Nvidia GPU. Make sure you have `nvidia-smi` tool avaliable, we use it for measuring power.
 
-2. install `cuda-toolkit/9.0.176` and `cuDNN/10.0v7.4.2`
+2. install `cuda-toolkit/9.0.176` and `cuDNN/10.0v7.4.2` libraries
 
 3. clone the repo, and cd into `code/` directory, run make
 
 ##### Note
-If you are using Clemson Palmetto cluser, there is a "qsub.txt" to help you get the machine in step1, and a "module.txt" to help you install the libraries in step2.
+If you are using Clemson Palmetto cluser, there is a `qsub.txt` to help you get the machine in step1, and a `module.txt` to help you install the libraries in step2.
 
 ### Usage
 #### Before Usage
 
 If you are not using V100 GPU, delete `db.txt` so that the program will do measurement fro scratch, since the existing data in `db.txt` was for V100. After doing this, the first run of the program for each DNN graph will cost 1~2 hours, in order to do some initial measurement.
 
-Even though you are using V100, if you have enough time,  it's still suggested to delete 'db.txt' and generate it for yourself, since there is no guarentee your V100 is exactly same as mine.
+Even though you are using V100, if you don't mind waiting,  it's still suggested to delete `db.txt` and generate it for yourself, since there is no guarentee your V100 is exactly same as mine.
 
 #### General Usage
 
