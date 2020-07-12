@@ -83,6 +83,7 @@ export orignal and metaflow optimized graph:
 ```
 
 ## run the export graphs on tensorflow
+(cd into the `tensorflow_py` fold of this repo)
 ```
 ./loop.sh ~/original  ~/metaflow_opt  ~/best_time ~/best_energy  |tee result.txt
 ```
