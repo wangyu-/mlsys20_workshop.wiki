@@ -7,7 +7,7 @@ qsub -I -l select=1:ncpus=10:ngpus=2:gpu_model=v100:mem=100gb,walltime=72:00:00
 ```
 module add cuda-toolkit/9.0.176
 module add cuDNN/10.0v7.4.2
-module add gcc/8.3.0
+module add gcc/6.3.0
 module load anaconda3/5.0.1
 export CUDA_VISIBLE_DEVICES=0
 ```
