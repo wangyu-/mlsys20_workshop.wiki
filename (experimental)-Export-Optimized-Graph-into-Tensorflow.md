@@ -95,7 +95,7 @@ export orignal and metaflow optimized graph:
 then you will get something similiar to:
 ```
 original        time= 2.21863 power= 71.1741 energy=157.698 energy2=106.67
-metaflow_opt    time= 2.11182 power= 71.822 energy=151.521 energy2=102.95
-best_time       time= 2.02639 power= 75.5738 energy=152.993 energy2=106.386
-best_energy     time= 1.99676 power= 77.2017 energy=153.992 energy2=108.067
+metaflow_opt    time= 2.02639 power= 75.5738 energy=152.993 energy2=106.386
+best_time       time= 1.99676 power= 77.2017 energy=153.992 energy2=108.067
+best_energy     time= 2.11182 power= 71.822 energy=151.521 energy2=102.95
 ```
