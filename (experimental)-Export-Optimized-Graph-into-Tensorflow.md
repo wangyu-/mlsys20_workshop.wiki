@@ -61,8 +61,9 @@ answer `1.3` for `Please specify the NCCL version you want to use. If NCCL 2.2 i
 
 for others, just use the default value
 
-## build and export graph of original metaflow
+## clone, build and export graph of original metaflow
 
+```git clone https://github.com/jiazhihao/metaflow_sysml19 ```
 before build, it's suggested to change `REPEAT_TIMES` in ops.h from `8` to `500`, and `num_runs` in `ops_cudnn.cu` from `10` to `100`
 
 (build steps omitted)
