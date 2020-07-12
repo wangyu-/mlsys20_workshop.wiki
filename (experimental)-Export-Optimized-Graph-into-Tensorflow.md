@@ -65,3 +65,36 @@ for others, just use the default value
 
 before build, it's suggested to change `REPEAT_TIMES` in ops.h from `8` to `500`, and `num_runs` in `ops_cudnn.cu` from `10` to `100`
 
+(build steps omitted)
+
+export orignal and metaflow optimized graph:
+```
+./mf --dnn squeezenet --export ~/original --noopt
+./mf --dnn squeezenet --export ~/metaflow_opt
+```
+## build and export graph of this repo
+
+(build steps omitted)
+
+```
+./mf --dnn squeezenet --params "1,0,0|1,1,1|1.05,300|50|1" --export ~/best_time
+./mf --dnn squeezenet --params "0,0,1|1,1,1|1.05,300|50|1" --export ~/best_energy
+```
+
+## run the export graphs on tensorflow
+```
+./loop.sh ~/original  ~/metaflow_opt  ~/best_time ~/best_energy  |tee result.txt
+```
+(the script will run forever before you kill it, once you get enough result,i.e 30 for each graph, kill it manually)
+
+## anslysis the results
+```
+./analysis.sh result.txt
+```
+then you will get something similiar to:
+```
+original        time= 2.21863 power= 71.1741 energy=157.698 energy2=106.67
+metaflow_opt    time= 2.11182 power= 71.822 energy=151.521 energy2=102.95
+best_time       time= 2.02639 power= 75.5738 energy=152.993 energy2=106.386
+best_energy     time= 1.99676 power= 77.2017 energy=153.992 energy2=108.067
+```
