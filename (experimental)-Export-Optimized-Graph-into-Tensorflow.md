@@ -33,5 +33,33 @@ cd mlsys20_workshop
 git checkout export
 ```
 
-## install bazel 
-follow the instruction at https://qiita.com/madaikiteruyo/items/4232f2b94d3ddaeb6fed
+## patch the tensflow source by using the file in this repo
+```
+cp mlsys20_workshop/tf_patch/executor.cc tensorflow-1.12.0/tensorflow/core/common_runtime/executor.cc
+cp mlsys20_workshop/tf_patch/cuda_dnn.cc tensorflow-1.12.0/tensorflow/stream_executor/cuda/cuda_dnn.cc
+cp mlsys20_workshop/tf_patch/stream.cc tensorflow-1.12.0/tensorflow/stream_executor/stream.cc
+```
+
+## install bazel for build tensorflow
+follow the instructions at https://qiita.com/madaikiteruyo/items/4232f2b94d3ddaeb6fed
+
+## build and install the patched tensorflow
+follow the insturctions at https://qiita.com/madaikiteruyo/items/90030c6cc42512452388
+
+when install numpy:
+
+use `pip install numpy==1.18.0` instead  of `pip install numpy`
+
+while running ./configure:
+
+answer `y` for `Do you wish to build TensorFlow with CUDA support? [y/N]`
+
+answer `/software/cuda-toolkit/9.0.176` for `Please specify the location where CUDA 9.0 toolkit is installed. Refer to README.md for more details. [Default is /usr/local/cuda]:`
+
+answer `1.3` for `Please specify the NCCL version you want to use. If NCCL 2.2 is not installed, then you can use version 1.3 that can be fetched automatically but it may have worse performance with multiple GPUs. [Default is 2.2]:`
+
+for others, just use the default value
+
+
+
+##
