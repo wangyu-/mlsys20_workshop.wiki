@@ -85,7 +85,7 @@ export orignal and metaflow optimized graph:
 ```
 ./loop.sh ~/original  ~/metaflow_opt  ~/best_time ~/best_energy  |tee result.txt
 ```
-(the script will run forever before you kill it, once you get enough result,i.e 30 for each graph, kill it manually)
+(the script will run forever before you kill it, once you get enough results, i.e. 30 for each graph, kill it manually)
 
 ## anslysis the results
 ```
