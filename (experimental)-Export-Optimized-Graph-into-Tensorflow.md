@@ -93,7 +93,7 @@ export orignal and metaflow optimized graph:
 ```
 ./analysis.sh result.txt
 ```
-then you will get something similiar to:
+then you will get results similiar to:
 ```
 original        time= 2.21863 power= 71.1741 energy=157.698 energy2=106.67
 metaflow_opt    time= 2.02639 power= 75.5738 energy=152.993 energy2=106.386
